@@ -1,0 +1,8 @@
+bin/
+*.class
+log.txt
+.classpath
+.project
+.settings/
+.idea/
+*.iml
