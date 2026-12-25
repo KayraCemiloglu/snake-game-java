@@ -11,6 +11,8 @@ Snake 1 [speed=1] score=10250 (alive)
 (press q + Enter to quit)
 ```
 
+> Bu proje bir üniversite dersi kapsamında, öğrenmek amacıyla yapılmıştır.
+
 ## Öne çıkanlar
 
 - **BFS ile yol bulma:** Yılanlar her hamleden önce yolu yeniden hesaplar.
